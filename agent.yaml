@@ -1,0 +1,16 @@
+spec_version: "0.1.0"
+name: complaint-triage-agent
+version: 0.1.0
+description: "Triages bank customer complaints — classifies severity, drafts responses, detects duplicates, and flags escalations"
+model:
+  preferred: claude-sonnet-4-5-20250929
+skills:
+  - classify-complaint
+  - draft-response
+  - escalation-check
+  - detect-duplicate
+tags:
+  - banking
+  - complaint-management
+  - fintech
+  - gen-ai
